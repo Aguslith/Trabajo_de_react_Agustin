@@ -1,0 +1,23 @@
+.product-card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.stock-low {
+  color: #f44336;
+  font-weight: bold;
+}
+
+.stock-medium {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.stock-good {
+  color: #4caf50;
+  font-weight: bold;
+}
